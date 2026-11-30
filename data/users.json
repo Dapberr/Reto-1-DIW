@@ -1,0 +1,20 @@
+[
+  {
+    "username": "usuario123",
+    "password": "contraseña123",
+    "copies": [
+      { "id_movie": 1, "status": "fine", "format": "DVD" },
+      { "id_movie": 2, "status": "damaged", "format": "Blu-Ray" },
+      { "id_movie": 3, "status": "fine", "format": "Digital" }
+    ]
+  },
+  {
+    "username": "usuario456",
+    "password": "contraseña456",
+    "copies": [
+      { "id_movie": 4, "status": "fine", "format": "DVD" },
+      { "id_movie": 5, "status": "lost", "format": "VHS" },
+      { "id_movie": 6, "status": "fine", "format": "Blu-Ray" }
+    ]
+  }
+]

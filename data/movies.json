@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Ciencia ficción",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "description": "Un ladrón especializado en robar secretos a través de los sueños recibe el encargo inverso: implantar una idea en la mente de un empresario."
+  },
+  {
+    "id": 2,
+    "title": "El Padrino",
+    "genre": "Drama",
+    "year": 1972,
+    "director": "Francis Ford Coppola",
+    "description": "La historia de la familia Corleone, una poderosa dinastía de la mafia, y el ascenso de Michael como nuevo jefe del clan."
+  },
+  {
+    "id": 3,
+    "title": "Pulp Fiction",
+    "genre": "Crimen",
+    "year": 1994,
+    "director": "Quentin Tarantino",
+    "description": "Varias historias de criminales de Los Ángeles se cruzan en una película coral de diálogos afilados y humor negro."
+  },
+  {
+    "id": 4,
+    "title": "Matrix",
+    "genre": "Ciencia ficción",
+    "year": 1999,
+    "director": "Lana y Lilly Wachowski",
+    "description": "Un programador descubre que la realidad que conoce es una simulación y se une a la rebelión contra las máquinas."
+  },
+  {
+    "id": 5,
+    "title": "Gladiator",
+    "genre": "Acción",
+    "year": 2000,
+    "director": "Ridley Scott",
+    "description": "Un general romano traicionado se convierte en gladiador y busca venganza contra el emperador que destruyó su vida."
+  },
+  {
+    "id": 6,
+    "title": "Toy Story",
+    "genre": "Animación",
+    "year": 1995,
+    "director": "John Lasseter",
+    "description": "Los juguetes de un niño cobran vida cuando nadie mira, y la llegada de uno nuevo altera la rivalidad entre Woody y Buzz."
+  },
+  {
+    "id": 7,
+    "title": "Parásitos",
+    "genre": "Thriller",
+    "year": 2019,
+    "director": "Bong Joon-ho",
+    "description": "Una familia sin recursos se infiltra poco a poco en la vida de una familia adinerada, con consecuencias inesperadas."
+  },
+  {
+    "id": 8,
+    "title": "Dune",
+    "genre": "Ciencia ficción",
+    "year": 2021,
+    "director": "Denis Villeneuve",
+    "description": "Paul Atreides viaja al peligroso planeta desértico Arrakis, fuente de la especia más valiosa del universo."
+  },
+  {
+    "id": 9,
+    "title": "Oppenheimer",
+    "genre": "Drama",
+    "year": 2023,
+    "director": "Christopher Nolan",
+    "description": "El físico J. Robert Oppenheimer lidera el Proyecto Manhattan y afronta las consecuencias de crear la bomba atómica."
+  },
+  {
+    "id": 10,
+    "title": "Interstellar",
+    "genre": "Ciencia ficción",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "description": "Un grupo de astronautas atraviesa un agujero de gusano en busca de un nuevo hogar para la humanidad."
+  }
+]

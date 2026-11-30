@@ -1,12 +1,14 @@
 {
   "name": "coleccion-cine",
-  "version": "1.0.0",
-  "description": "Entrega 1 - Gestión de colecciones cinematográficas: prototipo estático navegable con Node.js y Express",
+  "version": "2.0.0",
+  "description": "Entrega 2 - Gestión de colecciones cinematográficas: EJS, datos en JSON y sesiones con Express",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
   }
 }
