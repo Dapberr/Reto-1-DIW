@@ -1,0 +1,45 @@
+<%- include('partials/cabecera', { titulo: 'Inicio' }) %>
+
+    <section class="hero">
+      <h1>Toda tu colección de cine, en un solo lugar</h1>
+      <p>
+        MiColección Cine te permite registrar las copias de películas que tienes
+        (DVD, Blu-ray, VHS o digital), consultar su ficha y llevar el control de tu
+        catálogo personal desde cualquier dispositivo.
+      </p>
+      <div class="hero-actions">
+        <% if (locals.usuario) { %>
+          <a class="btn" href="/coleccion">Ir a mi colección</a>
+        <% } else { %>
+          <a class="btn" href="/login">Iniciar sesión</a>
+        <% } %>
+        <a class="btn btn-secondary" href="/contacto">Contacta con nosotros</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-funciones">
+      <h2 id="titulo-funciones">¿Qué puedes hacer?</h2>
+      <ul class="features">
+        <li><strong>Ver tu catálogo.</strong> Listado de todas tus copias, de un vistazo.</li>
+        <li><strong>Consultar detalles.</strong> Formato, estado y datos de cada copia.</li>
+        <li><strong>Acceso seguro.</strong> Tu colección es privada: entra con tu usuario.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="titulo-recientes">
+      <h2 id="titulo-recientes">Películas recientes</h2>
+      <p class="hint">Listado ilustrativo. Inicia sesión para ver tu colección real.</p>
+      <ul class="movies">
+        <% recientes.forEach((p) => { %>
+          <li class="movie-card">
+            <div class="poster p<%= (p.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= p.title %>"><%= p.title %></div>
+            <div class="movie-info">
+              <h3><%= p.title %></h3>
+              <p><%= p.year %> · <%= p.genre %></p>
+            </div>
+          </li>
+        <% }) %>
+      </ul>
+    </section>
+
+<%- include('partials/pie') %>

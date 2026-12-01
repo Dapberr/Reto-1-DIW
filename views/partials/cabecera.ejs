@@ -1,0 +1,41 @@
+<%
+  const tituloPagina = locals.titulo ? locals.titulo + ' · MiColección Cine' : 'MiColección Cine';
+  // Marca como página actual el enlace cuya ruta coincide (o cuelga de ella)
+  const actual = (...rutas) =>
+    rutas.some((r) => ruta === r || ruta.startsWith(r + '/')) ? ' aria-current="page"' : '';
+%><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= tituloPagina %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="/">Mi<span>Colección</span> Cine</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="/"<%- actual('/') %>>Inicio</a></li>
+          <% if (locals.usuario) { %>
+            <li><a href="/coleccion"<%- actual('/coleccion', '/copia') %>>Mi colección</a></li>
+          <% } %>
+          <li><a href="/contacto"<%- actual('/contacto') %>>Contacto</a></li>
+          <% if (locals.usuario) { %>
+            <li>
+              <form action="/logout" method="post" class="form-logout">
+                <button type="submit" class="nav-btn">Cerrar sesión (<%= locals.usuario %>)</button>
+              </form>
+            </li>
+          <% } else { %>
+            <li><a href="/login"<%- actual('/login') %>>Iniciar sesión</a></li>
+          <% } %>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">

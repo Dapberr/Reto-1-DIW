@@ -1,0 +1,13 @@
+<%
+  const cod = locals.codigo || 404;
+  const tit = locals.titulo || 'Página no encontrada';
+  const msg = locals.mensaje || 'La página que buscas no existe o se ha movido.';
+%><%- include('partials/cabecera', { titulo: tit }) %>
+
+    <section class="card">
+      <h1><%= cod %> · <%= tit %></h1>
+      <p><%= msg %></p>
+      <a class="btn" href="/">Volver al inicio</a>
+    </section>
+
+<%- include('partials/pie') %>

@@ -1,0 +1,45 @@
+<%- include('partials/cabecera', { titulo: pelicula.title }) %>
+<%
+  const estados = { fine: 'En buen estado', damaged: 'Dañada', lost: 'Perdida' };
+%>
+
+    <p class="breadcrumb"><a href="/coleccion">← Volver a mi colección</a></p>
+
+    <article class="detalle">
+      <div class="poster p<%= (pelicula.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= pelicula.title %>"><%= pelicula.title %></div>
+      <div>
+        <h1><%= pelicula.title %></h1>
+        <ul class="meta">
+          <li><%= pelicula.year %></li>
+          <li><%= pelicula.genre %></li>
+          <li>Dirigida por <%= pelicula.director %></li>
+        </ul>
+        <p><%= pelicula.description %></p>
+      </div>
+    </article>
+
+    <section aria-labelledby="titulo-copias">
+      <h2 id="titulo-copias">Tus copias (<%= copias.length %>)</h2>
+      <div class="tabla-wrap">
+        <table class="tabla-copias">
+          <thead>
+            <tr>
+              <th scope="col">Nº</th>
+              <th scope="col">Formato</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% copias.forEach((c, i) => { %>
+              <tr>
+                <td><%= i + 1 %></td>
+                <td><%= c.format %></td>
+                <td><span class="badge badge-<%= c.status %>"><%= estados[c.status] || c.status %></span></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<%- include('partials/pie') %>

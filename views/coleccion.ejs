@@ -1,0 +1,31 @@
+<%- include('partials/cabecera', { titulo: 'Mi colección' }) %>
+
+    <h1>Mi colección</h1>
+
+    <% if (coleccion.length === 0) { %>
+      <p>Todavía no tienes ninguna copia en tu colección.</p>
+    <% } else { %>
+      <p class="hint">
+        Hola, <%= locals.usuario %>. Tienes <%= coleccion.length %>
+        <%= coleccion.length === 1 ? 'película' : 'películas' %> en tu colección.
+        Pulsa una para ver su detalle.
+      </p>
+
+      <ul class="movies">
+        <% coleccion.forEach(({ pelicula, copias }) => { %>
+          <li class="movie-card">
+            <a class="card-link" href="/copia/<%= pelicula.id %>">
+              <div class="poster p<%= (pelicula.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= pelicula.title %>"><%= pelicula.title %></div>
+              <div class="movie-info">
+                <h3><%= pelicula.title %></h3>
+                <p><%= pelicula.year %> · <%= pelicula.genre %></p>
+                <p class="copies-summary"><%= copias.length %> <%= copias.length === 1 ? 'copia' : 'copias' %>: <%= copias.map((c) => c.format).join(', ') %></p>
+                <span class="ver-detalle">Ver detalle →</span>
+              </div>
+            </a>
+          </li>
+        <% }) %>
+      </ul>
+    <% } %>
+
+<%- include('partials/pie') %>
