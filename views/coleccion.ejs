@@ -15,7 +15,7 @@
         <% coleccion.forEach(({ pelicula, copias }) => { %>
           <li class="movie-card">
             <a class="card-link" href="/copia/<%= pelicula.id %>">
-              <div class="poster p<%= (pelicula.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= pelicula.title %>"><%= pelicula.title %></div>
+              <img class="poster" src="<%= pelicula.posterUrl %>" alt="Cartel de <%= pelicula.title %>" loading="lazy" decoding="async">
               <div class="movie-info">
                 <h3><%= pelicula.title %></h3>
                 <p><%= pelicula.year %> · <%= pelicula.genre %></p>

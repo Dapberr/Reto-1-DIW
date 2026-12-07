@@ -6,7 +6,7 @@
     <p class="breadcrumb"><a href="/coleccion">← Volver a mi colección</a></p>
 
     <article class="detalle">
-      <div class="poster p<%= (pelicula.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= pelicula.title %>"><%= pelicula.title %></div>
+      <img class="poster" src="<%= pelicula.posterUrl %>" alt="Cartel de <%= pelicula.title %>" decoding="async">
       <div>
         <h1><%= pelicula.title %></h1>
         <ul class="meta">

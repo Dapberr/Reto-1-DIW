@@ -1,6 +1,5 @@
 <%
   const tituloPagina = locals.titulo ? locals.titulo + ' · MiColección Cine' : 'MiColección Cine';
-  // Marca como página actual el enlace cuya ruta coincide (o cuelga de ella)
   const actual = (...rutas) =>
     rutas.some((r) => ruta === r || ruta.startsWith(r + '/')) ? ' aria-current="page"' : '';
 %><!DOCTYPE html>

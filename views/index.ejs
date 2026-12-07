@@ -26,13 +26,13 @@
       </ul>
     </section>
 
-    <section aria-labelledby="titulo-recientes">
-      <h2 id="titulo-recientes">Películas recientes</h2>
-      <p class="hint">Listado ilustrativo. Inicia sesión para ver tu colección real.</p>
+    <section aria-labelledby="titulo-peliculas">
+      <h2 id="titulo-peliculas">Películas del catálogo</h2>
+      <p class="hint">Catálogo completo. Inicia sesión para ver tu colección personal.</p>
       <ul class="movies">
-        <% recientes.forEach((p) => { %>
+        <% peliculas.forEach((p) => { %>
           <li class="movie-card">
-            <div class="poster p<%= (p.id % 6) + 1 %>" role="img" aria-label="Cartel de <%= p.title %>"><%= p.title %></div>
+            <img class="poster" src="<%= p.posterUrl %>" alt="Cartel de <%= p.title %>" loading="lazy" decoding="async">
             <div class="movie-info">
               <h3><%= p.title %></h3>
               <p><%= p.year %> · <%= p.genre %></p>

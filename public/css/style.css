@@ -42,7 +42,6 @@ a:hover { text-decoration: none; }
 }
 .skip-link:focus { left: 0; }
 
-/* Cabecera y navegación */
 .site-header {
   background: var(--surface);
   border-bottom: 1px solid var(--surface-2);
@@ -86,7 +85,6 @@ a:hover { text-decoration: none; }
   font-weight: 600;
 }
 
-/* Contenido */
 main {
   flex: 1;
   width: 100%;
@@ -140,7 +138,6 @@ h2 { margin-top: 2rem; }
 }
 .features strong { color: var(--accent); }
 
-/* Listado de películas */
 .movies {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -154,26 +151,16 @@ h2 { margin-top: 2rem; }
   overflow: hidden;
 }
 .poster {
+  display: block;
+  width: 100%;
   aspect-ratio: 2 / 3;
-  display: flex;
-  align-items: flex-end;
-  padding: .8rem;
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: #fff;
-  text-shadow: 0 1px 4px rgba(0,0,0,.6);
+  object-fit: cover;
+  background: var(--surface-2);
 }
-.p1 { background: linear-gradient(160deg, #3b2f8f, #12141c); }
-.p2 { background: linear-gradient(160deg, #a23b2a, #1a0f0d); }
-.p3 { background: linear-gradient(160deg, #1f7a6d, #0d1a18); }
-.p4 { background: linear-gradient(160deg, #8a6d1f, #1a1608); }
-.p5 { background: linear-gradient(160deg, #7a1f6f, #180d17); }
-.p6 { background: linear-gradient(160deg, #1f4f8a, #0b1220); }
 .movie-info { padding: .7rem .9rem 1rem; }
 .movie-info h3 { margin: 0; font-size: 1rem; }
 .movie-info p { margin: .2rem 0 0; color: var(--muted); font-size: .9rem; }
 
-/* Formularios */
 .card {
   background: var(--surface);
   border-radius: var(--radius);
@@ -210,7 +197,6 @@ textarea { min-height: 140px; resize: vertical; }
 
 .form-links { margin-top: 1.2rem; font-size: .95rem; }
 
-/* Pie */
 .site-footer {
   background: var(--surface);
   color: var(--muted);
@@ -224,7 +210,6 @@ textarea { min-height: 140px; resize: vertical; }
   .header-inner { justify-content: center; }
 }
 
-/* ===== Entrega 2: sesión, colección y detalle ===== */
 .nav-list { align-items: center; }
 .form-logout { margin: 0; }
 .nav-btn {
@@ -244,7 +229,6 @@ textarea { min-height: 140px; resize: vertical; }
   margin: 0 0 1.1rem;
 }
 
-/* Tarjetas de la colección (enlace completo) */
 .card-link { display: block; color: inherit; text-decoration: none; height: 100%; }
 .card-link:hover .movie-info h3 { color: var(--accent); }
 .card-link:focus-visible { outline-offset: -3px; }
@@ -257,7 +241,6 @@ textarea { min-height: 140px; resize: vertical; }
   font-size: .9rem;
 }
 
-/* Detalle */
 .breadcrumb { margin: 0 0 1rem; }
 .detalle {
   display: grid;
@@ -282,7 +265,6 @@ textarea { min-height: 140px; resize: vertical; }
   font-size: .9rem;
 }
 
-/* Tabla de copias */
 .tabla-wrap { overflow-x: auto; }
 .tabla-copias {
   width: 100%;
@@ -300,7 +282,6 @@ textarea { min-height: 140px; resize: vertical; }
 .tabla-copias th { color: var(--muted); font-size: .9rem; }
 .tabla-copias tr:last-child td { border-bottom: 0; }
 
-/* Estado de la copia: el texto lleva el significado, el color solo refuerza */
 .badge {
   display: inline-block;
   padding: .15rem .6rem;

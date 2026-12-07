@@ -2,6 +2,7 @@
   {
     "id": 1,
     "title": "Inception",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg",
     "genre": "Ciencia ficción",
     "year": 2010,
     "director": "Christopher Nolan",
@@ -10,6 +11,7 @@
   {
     "id": 2,
     "title": "El Padrino",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
     "genre": "Drama",
     "year": 1972,
     "director": "Francis Ford Coppola",
@@ -18,6 +20,7 @@
   {
     "id": 3,
     "title": "Pulp Fiction",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
     "genre": "Crimen",
     "year": 1994,
     "director": "Quentin Tarantino",
@@ -26,6 +29,7 @@
   {
     "id": 4,
     "title": "Matrix",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
     "genre": "Ciencia ficción",
     "year": 1999,
     "director": "Lana y Lilly Wachowski",
@@ -34,6 +38,7 @@
   {
     "id": 5,
     "title": "Gladiator",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
     "genre": "Acción",
     "year": 2000,
     "director": "Ridley Scott",
@@ -42,6 +47,7 @@
   {
     "id": 6,
     "title": "Toy Story",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jvn7wy3RSNEXnFSXLpH2of2LcV6.jpg",
     "genre": "Animación",
     "year": 1995,
     "director": "John Lasseter",
@@ -50,6 +56,7 @@
   {
     "id": 7,
     "title": "Parásitos",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4N55tgxDW0RRATyrZHbx0q9HUKv.jpg",
     "genre": "Thriller",
     "year": 2019,
     "director": "Bong Joon-ho",
@@ -58,6 +65,7 @@
   {
     "id": 8,
     "title": "Dune",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
     "genre": "Ciencia ficción",
     "year": 2021,
     "director": "Denis Villeneuve",
@@ -66,6 +74,7 @@
   {
     "id": 9,
     "title": "Oppenheimer",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
     "genre": "Drama",
     "year": 2023,
     "director": "Christopher Nolan",
@@ -74,9 +83,28 @@
   {
     "id": 10,
     "title": "Interstellar",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
     "genre": "Ciencia ficción",
     "year": 2014,
     "director": "Christopher Nolan",
     "description": "Un grupo de astronautas atraviesa un agujero de gusano en busca de un nuevo hogar para la humanidad."
+  },
+  {
+    "id": 11,
+    "title": "Dune: Parte dos",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+    "genre": "Ciencia ficción",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "description": "Paul Atreides se une a Chani y los Fremen mientras busca venganza y trata de evitar un futuro terrible."
+  },
+  {
+    "id": 12,
+    "title": "Del revés 2",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lE3DCRI7bQgHSiIuEPcFiXpiuGV.jpg",
+    "genre": "Animación",
+    "year": 2024,
+    "director": "Kelsey Mann",
+    "description": "Riley entra en la adolescencia y nuevas emociones, como Ansiedad, llegan al Cuartel General de su mente."
   }
 ]

@@ -38,6 +38,10 @@ Si un usuario sin sesión entra en una ruta protegida, se le redirige a `/login`
 identificarse, vuelve a la página que quería.
 Un usuario solo puede ver sus propias copias: pedir la película de otro usuario devuelve 404.
 
+Cada película de `data/movies.json` debe incluir `posterUrl` con una URL absoluta HTTP o HTTPS
+de su portada. El catálogo valida este campo al cargar los datos y lo muestra en el inicio,
+la colección y el detalle de cada película.
+
 ## Estructura
 
 ```

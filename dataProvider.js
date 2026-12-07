@@ -1,5 +1,3 @@
-// Módulo encapsulado de acceso a datos.
-// El resto de la aplicación NO lee los JSON directamente: siempre pasa por aquí.
 const fs = require('fs');
 const path = require('path');
 
@@ -10,29 +8,37 @@ function leerJSON(nombreArchivo) {
   return JSON.parse(fs.readFileSync(ruta, 'utf8'));
 }
 
-// ---------- Películas ----------
-
 function getPeliculas() {
-  return leerJSON('movies.json');
+  const peliculas = leerJSON('movies.json');
+
+  for (const pelicula of peliculas) {
+    let urlPortada;
+    try {
+      urlPortada = new URL(pelicula.posterUrl);
+    } catch {
+      throw new Error(`La película "${pelicula.title}" debe incluir una URL válida en "posterUrl".`);
+    }
+
+    if (!['http:', 'https:'].includes(urlPortada.protocol)) {
+      throw new Error(`La película "${pelicula.title}" debe incluir una URL HTTP o HTTPS en "posterUrl".`);
+    }
+  }
+
+  return peliculas;
 }
 
 function getPeliculaPorId(id) {
   return getPeliculas().find((p) => p.id === Number(id)) || null;
 }
 
-// Las n películas más recientes (por año de estreno)
 function getPeliculasRecientes(n = 6) {
   return [...getPeliculas()].sort((a, b) => b.year - a.year).slice(0, n);
 }
-
-// ---------- Usuarios y autenticación ----------
 
 function getUsuarios() {
   return leerJSON('users.json');
 }
 
-// Devuelve { username } si las credenciales son correctas; si no, null.
-// Nunca se devuelve la contraseña ni se guarda en la sesión.
 function autenticar(username, password) {
   const usuario = getUsuarios().find(
     (u) => u.username === username && u.password === password
@@ -40,10 +46,6 @@ function autenticar(username, password) {
   return usuario ? { username: usuario.username } : null;
 }
 
-// ---------- Colección de un usuario ----------
-
-// Copias del usuario agrupadas por película:
-// [{ pelicula: {...}, copias: [{ status, format }, ...] }, ...]
 function getColeccion(username) {
   const usuario = getUsuarios().find((u) => u.username === username);
   if (!usuario) return [];
@@ -65,8 +67,6 @@ function getColeccion(username) {
   return [...agrupadas.values()];
 }
 
-// Detalle de una película SOLO si el usuario tiene copias de ella.
-// Así un usuario no puede ver las copias de otro.
 function getDetalleCopia(username, idPelicula) {
   const id = Number(idPelicula);
   if (!Number.isInteger(id)) return null;

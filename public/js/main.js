@@ -1,5 +1,3 @@
-// Simulación del formulario de contacto (todavía sin backend).
-// El login ya NO se simula: lo procesa el servidor (POST /login).
 (function () {
   const form = document.getElementById('form-contacto');
   if (!form) return;
